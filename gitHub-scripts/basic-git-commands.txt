@@ -1,0 +1,59 @@
+GIT INITIAL SET UP FOR LINUX:
+
+Basic commands:
+	- git config
+	- git init
+	- git status
+	- git config --list
+	- git help <verb>
+	- git <verb> --help
+	- git log
+	- git reset 
+	- git reset <file name>
+	- git commit -m 'message'
+	- git clone <url>
+	- git branch -a 
+	- git remote -v
+	- git config --global init.defaultBranch 'main'
+	- git config --global user.username 'shinhosuck'
+	- git config --global user.email 'shinhosuck1973@gmail.com'
+	-git init 
+	-git remote add origin https://github.com/shinhosuck/project-name.git
+	-git diff
+	-git pull origin main
+	-git fetch
+
+1. Install git:
+	- sudo apt install git -> if not already installed 
+
+2. Global settings:
+	- git config --global user.username 'shinhosuck' 
+	- git config --global user.email 'shinhosuck1973@gmail.com' 
+
+3 Config list command(username, email and etc):
+	- git config --list
+
+4. Git help with verbs:
+	- git help <verb>
+	- git <verb> --help
+	- 'verb' -> action words such as: 'config', 'add'
+	
+5. Initialize repository from existing code:
+	run command 'git init' from the project dir
+	Example:
+		anderson@anderson-HP17:~$cd DEV/projects/my-project
+		anderson@anderson-HP1:~/DEV/projects/my-project$ git init
+		
+6. Add to staging area:
+	- git add -A -> adds all files and folders
+	- git add . -> also adds all files and folders
+
+7. Reset file/folder or files/folders:
+	- git reset <file name> -> resets single item
+	- git reset -> resets all
+
+8. Commit project:
+	- git commit -m 'Initial commit'
+	
+9. Clone repository:
+	git clone https://git-hub.com/shinhosuck/blog.git

@@ -1,0 +1,48 @@
+Git fetch — quick reference
+
+What does git fetch do?
+
+git fetch downloads the latest commits and remote-tracking information
+from a remote repository, such as GitHub.
+
+It does NOT merge those changes into your current local branch or change
+your working files.
+
+Basic command
+
+    git fetch origin
+
+Inspect incoming commits
+
+To see commits on the remote main branch that are not yet in your local
+main:
+
+    git log main..origin/main --oneline
+
+Inspect file changes
+
+    git diff main origin/main
+
+Integrate the changes
+
+If you are on your local main branch and are ready to integrate the
+remote changes:
+
+    git merge origin/main
+
+Alternatively, use:
+
+    git pull origin main
+
+git pull performs a fetch and then integrates the fetched changes.
+
+Remember
+
+-   git fetch = download remote updates; inspect them before
+    integrating.
+-   git merge origin/main = integrate the fetched remote main branch
+    into your current branch.
+-   git pull origin main = fetch and integrate in one command.
+
+Tip: Before merging or pulling, protect any local work you have not
+committed.
