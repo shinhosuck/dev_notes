@@ -3,18 +3,32 @@
     console.log(obj)
 }
 
+// Dynamic url
+window.history.replaceState(null, '', '/new/url/')
+window.history.pushState(null, '', '/new/url/')
+
 // Get csrf token from the django form
 const csrf = document.getElementsByName('csrfmiddlewaretoken')
 console.log(csrf[0].value)
 
  // searchParams
  const url = new URL(document.URL)
+
+// Get multiple search queries
+ const searches = new searchParams(url.search)
+ const queriesObj = Object.fromEntries(searches.entries()) // this is search params in object/dictionary
+
+ // Get single search query
  const search = url.searchParams.get('q')
+
  // searchParams = URLSearchParams()
  or
  const url = document.URL
  const newUrl = new URL(url)
  const search = newUrl.searchParams.get('q');
+
+ or
+ const search = new URLSearchParams(window.location.search).get('q');
 
  // location of the scroll bar
 window.addEventListener('scroll', function(){
@@ -38,6 +52,7 @@ console.log(window.innerHeight)
 
 // redirect to new url
    let data = 'dog'
+   window.location = 'gives location object'
   window.location.href = `https://www.google.com/search?q=${data}`
   window.open(`https://www.google.com/search?q=${data}`, '_blank')
 
@@ -114,6 +129,7 @@ createDocumentFragment() -> use this with document.createElement(), append the e
 await Promise.all(ids.map((id)=>getPosts(id))) -> this gets all the promises at once,but one fails, all fails
 await Promise.allSettled(ids.map((id)=>getPosts(id))) -> this get all the promises at once,failed items are omitted.
 Array.isArray(someValue)
+replaceChildren()
 
 const path = e.composedPath()
 path.some((element)=>console.log(element))
@@ -180,6 +196,11 @@ const FetchData = async()=> {
     console.log(data)
 }
 FetchData()
+
+// None async
+fetch('https://api.com')
+.then((res) => res.json())
+.then((data) => console.log(data))
 
 
 // Get Random Number

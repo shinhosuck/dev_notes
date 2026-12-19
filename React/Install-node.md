@@ -17,7 +17,7 @@ react-app will be created inside of the folder-name could be anything
 npx create-react-app "create-folder"->react-app will be created inside of the folder-name could be anything
 
 
-if node is not installed:
+IF NODE IS NOT INSTALLED:
 
 Node.js Current:
 curl -fsSL https://deb.nodesource.com/setup_current.x | sudo -E bash -
@@ -27,7 +27,10 @@ Node.js LTS:
 curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
-
-
 npx create-react-app my_app
-npm start run
+npm run start or npm start
+
+IF NODE IS INSTALLED:
+
+npx create-react-app "my_app"
+npm run start

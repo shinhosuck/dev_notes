@@ -10,7 +10,7 @@ mkdir 'folder name'
 
 # CREATE TEXT FILE:
 touch 'file.name' -> create a file
-cat > file.name -> open the file
+cat > file.name -> open the file and displays the content
 control + d -> ends the writting
 
 # INSTALL VENV
@@ -58,7 +58,10 @@ snap refresh --hold=24h firefox -> per snap app for period of time
 snap refresh --unhold
 snap refresh --unhold firefox -> per snap app
 
-
+# Fix NTFS drive error
+sudo ntfsfix /dev/sda1
+dev -> device
+sda1 -> type of external drive
 
 
 

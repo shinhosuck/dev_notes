@@ -1,0 +1,7 @@
+ 
+tar -xvzf file.tar.gz
+
+x = extract
+v = verbose (shows files being extracted)
+z = gzip compression
+f = file name

@@ -11,7 +11,7 @@ const [searchParams, setSearchParams] = useSearchParams() -> <button onClick={()
 
 9. State prop to Link:
 const [searchParams, setSearchParams] = useSearchParams()
-<Link to={`/product/${id}/detail`} state={{search:`?${searchParams.toString()}`}}>Detail</Link>
+<Link to={`/product/${id}/detail`} state={{search:`?${searchParams.toString()}`}}>Detail</Link> => useLoacation() hook is the receiver of state prop.
 
 10. useConext() / need to create custom contextApi using 'createContext()'
 
@@ -27,7 +27,7 @@ const [searchParams, setSearchParams] = useSearchParams()
 
 16. Outlet
 
-17. useOutletContext / in the <Outlet context={}> pass obj to the cotext.
+17. useOutletContext / in the <Outlet context={}> pass obj to the cotext. Child component uses 'useOutletContext()'
 
 18. end / <NavLink to='/description' end>Description</NavLink> end is used when you don't want the activeNavLink to match the parentLayout.
 
@@ -36,7 +36,7 @@ const [searchParams, setSearchParams] = useSearchParams()
 20. dot(.) on <NavLink to='.'><NavLink> / dot(.) on NavLink or Link represents current path.
 
 <!-- LOADER / <Route  loader={} />  -->
-When the loader is passed to a <Route loader={}/>, the the function in the loader gets called first, the function checks the neccessary condition or performs given task before the component get loaded. If the given task in the function returns 'false', the component will not laod.
+When the loader is passed to a <Route loader={}/>, the function in the loader gets called first, the function checks the neccessary condition or performs given task before the component get loaded. If the given task in the function returns 'false', the component will not laod.
 
 21. redirect() / used with custom loader function:  
     export const userLoader = async() => {

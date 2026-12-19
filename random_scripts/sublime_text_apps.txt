@@ -7,6 +7,5 @@ Apps:
 5. Emmet
 6. FileIcons
 7. JS Snippets
-8. Package Control
 9. React ES6 Snippets
 10. SideBarEnhancements
